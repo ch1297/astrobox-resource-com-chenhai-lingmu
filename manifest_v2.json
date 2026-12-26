@@ -1,0 +1,60 @@
+{
+  "item": {
+    "id": "com.chenhai.lingmu",
+    "restype": "quick_app",
+    "name": "灵木问道",
+    "description": "从一介凡人到诸天仙帝，砍树爆装备、渡劫飞升、挑战百人幻境，开启属于你的修仙之旅",
+    "preview": [
+      "media/34852.png",
+      "media/34851.png",
+      "media/34850.png"
+    ],
+    "icon": "media/34847.png",
+    "cover": "media/34838.png",
+    "author": [
+      {
+        "name": "ch666",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb11": {
+      "version": "5.2.1",
+      "file_name": "downloads/xmb11-lingmu-5.2.1.rpk",
+      "versionCode": 75
+    },
+    "xmb11nfc": {
+      "version": "5.2.1",
+      "file_name": "downloads/xmb11-lingmu-5.2.1.rpk",
+      "versionCode": 75
+    },
+    "xmb9": {
+      "version": "5.2.1",
+      "file_name": "downloads/xmb9-lingmu-5.2.1.rpk",
+      "versionCode": 75
+    },
+    "xmb9p": {
+      "version": "5.2.1",
+      "file_name": "downloads/xmb9p-lingmu-5.2.1.rpk",
+      "versionCode": 75
+    },
+    "xmb10": {
+      "version": "5.2.1",
+      "file_name": "downloads/xmb11-lingmu-5.2.1.rpk",
+      "versionCode": 75
+    },
+    "xmb10nfc": {
+      "version": "5.2.1",
+      "file_name": "downloads/xmb11-lingmu-5.2.1.rpk",
+      "versionCode": 75
+    },
+    "xmb10p": {
+      "version": "5.2.1",
+      "file_name": "downloads/xmb9p-lingmu-5.2.1.rpk",
+      "versionCode": 75
+    }
+  },
+  "ext": {}
+}
